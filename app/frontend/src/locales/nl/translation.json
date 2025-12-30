@@ -1,6 +1,6 @@
 {
-    "pageTitle": "Azure OpenAI + AI Search",
-    "headerTitle": "Azure OpenAI + AI Search",
+    "pageTitle": "Aerogen Knowledge Assistant (Unofficial POC)",
+    "headerTitle": "Aerogen Knowledge Assistant (Unofficial POC)",
     "chat": "Chat",
     "qa": "Stel een vraag",
     "login": "Inloggen",
@@ -37,16 +37,16 @@
     "chatEmptyStateTitle": "Chat met je gegevens",
     "chatEmptyStateSubtitle": "Stel een vraag of probeer een voorbeeld",
     "defaultExamples": {
-        "1": "Wat zit er in mijn Northwind Health Plus-pakket dat niet in het standaardpakket zit?",
-        "2": "Wat gebeurt er tijdens een functioneringsgesprek?",
-        "3": "Wat doet een Product Manager?",
+        "1": "From the document titled Aerogen Clinical White Paper, what are the key points? Quote and cite the section.",
+        "2": "What warnings are listed for Aerogen Pro? Quote and cite the section.",
+        "3": "What ventilatory support modes are mentioned as compatible with Aerogen technology? Quote and cite.",
         "placeholder": "Typ een nieuwe vraag (bijv. dekt mijn pakket jaarlijkse oogonderzoeken?)"
     },
     "askTitle": "Stel je vraag aan de data",
     "multimodalExamples": {
-        "1": "Vergelijk de impact van rentetarieven en het BBP op financiële markten.",
-        "2": "Wat is de verwachte trend voor de S&P 500-index voor de komende vijf jaar? Vergelijk dit met de eerdere prestaties van de S&P 500",
-        "3": "Kun je enige correlatie vinden tussen olieprijzen en markttrends?",
+        "1": "From the document titled Aerogen Clinical White Paper, what are the key points? Quote and cite the section.",
+        "2": "What warnings are listed for Aerogen Pro? Quote and cite the section.",
+        "3": "What ventilatory support modes are mentioned as compatible with Aerogen technology? Quote and cite.",
         "placeholder": "Voorbeeld: dekt mijn pakket jaarlijkse oogonderzoeken?"
     },
     "generatingAnswer": "Antwoord genereren",

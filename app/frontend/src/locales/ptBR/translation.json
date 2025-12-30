@@ -1,6 +1,6 @@
 {
-    "pageTitle": "Azure OpenAI + AI Search",
-    "headerTitle": "Azure OpenAI + AI Search",
+    "pageTitle": "Aerogen Knowledge Assistant (Unofficial POC)",
+    "headerTitle": "Aerogen Knowledge Assistant (Unofficial POC)",
     "chat": "Chat",
     "qa": "Faça uma pergunta",
     "login": "Entrar",
@@ -37,16 +37,16 @@
     "chatEmptyStateTitle": "Converse com seus dados",
     "chatEmptyStateSubtitle": "Pergunte qualquer coisa ou tente um exemplo",
     "defaultExamples": {
-        "1": "O que está incluído no meu plano Northwind Health Plus que não está no padrão?",
-        "2": "O que acontece em uma avaliação de desempenho?",
-        "3": "O que faz um Gerente de Produto?",
+        "1": "From the document titled Aerogen Clinical White Paper, what are the key points? Quote and cite the section.",
+        "2": "What warnings are listed for Aerogen Pro? Quote and cite the section.",
+        "3": "What ventilatory support modes are mentioned as compatible with Aerogen technology? Quote and cite.",
         "placeholder": "Digite uma nova pergunta (por exemplo: Meu plano cobre exames oftalmológicos anuais?)"
     },
     "askTitle": "Pergunte aos seus dados",
     "multimodalExamples": {
-        "1": "Compare o impacto das taxas de juros e do PIB nos mercados financeiros.",
-        "2": "Qual é a tendência esperada para o índice S&P 500 nos próximos cinco anos? Compare com o desempenho passado do S&P 500",
-        "3": "Você pode identificar alguma correlação entre os preços do petróleo e as tendências do mercado de ações?",
+        "1": "From the document titled Aerogen Clinical White Paper, what are the key points? Quote and cite the section.",
+        "2": "What warnings are listed for Aerogen Pro? Quote and cite the section.",
+        "3": "What ventilatory support modes are mentioned as compatible with Aerogen technology? Quote and cite.",
         "placeholder": "Exemplo: Meu plano cobre exames oftalmológicos anuais?"
     },
     "generatingAnswer": "Gerando resposta",

@@ -1,6 +1,6 @@
 {
-    "pageTitle": "Azure OpenAI + AI Search",
-    "headerTitle": "Azure OpenAI + AI Search",
+    "pageTitle": "Aerogen Knowledge Assistant (Unofficial POC)",
+    "headerTitle": "Aerogen Knowledge Assistant (Unofficial POC)",
     "chat": "Chat",
     "qa": "Ask a question",
     "login": "Login",
@@ -37,16 +37,16 @@
     "chatEmptyStateTitle": "Chat with your data",
     "chatEmptyStateSubtitle": "Ask anything or try an example",
     "defaultExamples": {
-        "1": "What is included in my Northwind Health Plus plan that is not in standard?",
-        "2": "What happens in a performance review?",
-        "3": "What does a Product Manager do?",
+        "1": "From the document titled Aerogen Clinical White Paper, what are the key points? Quote and cite the section.",
+        "2": "What warnings are listed for Aerogen Pro? Quote and cite the section.",
+        "3": "What ventilatory support modes are mentioned as compatible with Aerogen technology? Quote and cite.",
         "placeholder": "Type a new question (e.g. does my plan cover annual eye exams?)"
     },
     "askTitle": "Ask your data",
     "multimodalExamples": {
-        "1": "Compare the impact of interest rates and GDP in financial markets.",
-        "2": "What is the expected trend for the S&P 500 index over the next five years? Compare it to the past S&P 500 performance",
-        "3": "Can you identify any correlation between oil prices and stock market trends?",
+        "1": "From the document titled Aerogen Clinical White Paper, what are the key points? Quote and cite the section.",
+        "2": "What warnings are listed for Aerogen Pro? Quote and cite the section.",
+        "3": "What ventilatory support modes are mentioned as compatible with Aerogen technology? Quote and cite.",
         "placeholder": "Example: Does my plan cover annual eye exams?"
     },
     "generatingAnswer": "Generating answer",

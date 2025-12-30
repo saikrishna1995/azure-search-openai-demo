@@ -1,6 +1,6 @@
 {
-    "pageTitle": "Azure OpenAI + AI Search",
-    "headerTitle": "Azure OpenAI + AI Search",
+    "pageTitle": "Aerogen Knowledge Assistant (Unofficial POC)",
+    "headerTitle": "Aerogen Knowledge Assistant (Unofficial POC)",
     "chat": "Chat",
     "qa": "Stil et spørgsmål",
     "login": "Log ind",
@@ -36,16 +36,16 @@
     "chatEmptyStateTitle": "Chat med dine data",
     "chatEmptyStateSubtitle": "Spørg om hvad som helst eller prøv et eksempel",
     "defaultExamples": {
-        "1": "Hvad er inkluderet i min Northwind Health Plus plan, som ikke er i standardplanen?",
-        "2": "Hvordan foregår en medarbejderevaluering?",
-        "3": "Hvad laver en produktchef?",
+        "1": "From the document titled Aerogen Clinical White Paper, what are the key points? Quote and cite the section.",
+        "2": "What warnings are listed for Aerogen Pro? Quote and cite the section.",
+        "3": "What ventilatory support modes are mentioned as compatible with Aerogen technology? Quote and cite.",
         "placeholder": "Skriv et nyt spørgsmål (f.eks. dækker min plan årlige øjenundersøgelser?)"
     },
     "askTitle": "Spørg til dine data",
     "multimodalExamples": {
-        "1": "Sammenlign effekten af renter og BNP på finansmarkederne.",
-        "2": "Hvad er den forventede tendens for S&P 500 indekset over de næste fem år? Sammenlign det med tidligere S&P 500 præstation.",
-        "3": "Kan du identificere nogen korrelation mellem oliepriser og aktiemarkedets tendenser?",
+        "1": "From the document titled Aerogen Clinical White Paper, what are the key points? Quote and cite the section.",
+        "2": "What warnings are listed for Aerogen Pro? Quote and cite the section.",
+        "3": "What ventilatory support modes are mentioned as compatible with Aerogen technology? Quote and cite.",
         "placeholder": "Eksempel: Dækker min plan årlige øjenundersøgelser?"
     },
     "generatingAnswer": "Genererer svar",
