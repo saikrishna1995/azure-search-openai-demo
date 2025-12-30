@@ -78,6 +78,7 @@ const Layout = () => {
             <main className={styles.main} id="main-content">
                 <Outlet />
             </main>
+            <footer className={styles.footer}>Uses publicly available documents. Informational only. Not medical advice.</footer>
         </div>
     );
 };

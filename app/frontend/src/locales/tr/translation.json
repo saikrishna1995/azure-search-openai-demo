@@ -1,6 +1,6 @@
 {
-    "pageTitle": "Azure OpenAI + AI Arama",
-    "headerTitle": "Azure OpenAI + AI Arama",
+    "pageTitle": "Aerogen Knowledge Assistant (Unofficial POC)",
+    "headerTitle": "Aerogen Knowledge Assistant (Unofficial POC)",
     "chat": "Sohbet",
     "qa": "Bir soru sor",
     "login": "Giriş yap",
@@ -37,16 +37,16 @@
     "chatEmptyStateTitle": "Verilerinizle sohbet edin",
     "chatEmptyStateSubtitle": "Bir soru sorun veya bir örnek deneyin",
     "defaultExamples": {
-        "1": "Northwind Health Plus planımda standart planda olmayan neler var?",
-        "2": "Performans değerlendirmesinde ne olur?",
-        "3": "Bir Ürün Yöneticisi ne yapar?",
+        "1": "From the document titled Aerogen Clinical White Paper, what are the key points? Quote and cite the section.",
+        "2": "What warnings are listed for Aerogen Pro? Quote and cite the section.",
+        "3": "What ventilatory support modes are mentioned as compatible with Aerogen technology? Quote and cite.",
         "placeholder": "Yeni bir soru yazın (ör. planım yıllık göz muayenelerini kapsıyor mu?)"
     },
     "askTitle": "Verilerinize sorun",
     "multimodalExamples": {
-        "1": "Faiz oranları ve GSYİH'nin finansal piyasalar üzerindeki etkisini karşılaştırın.",
-        "2": "Önümüzdeki beş yıl için S&P 500 endeksinin beklenen trendi nedir? Geçmiş S&P 500 performansı ile karşılaştırın",
-        "3": "Petrol fiyatları ile borsa trendleri arasında herhangi bir korelasyon bulabilir misiniz?",
+        "1": "From the document titled Aerogen Clinical White Paper, what are the key points? Quote and cite the section.",
+        "2": "What warnings are listed for Aerogen Pro? Quote and cite the section.",
+        "3": "What ventilatory support modes are mentioned as compatible with Aerogen technology? Quote and cite.",
         "placeholder": "Örnek: Planım yıllık göz muayenelerini kapsıyor mu?"
     },
     "generatingAnswer": "Cevap oluşturuluyor",
